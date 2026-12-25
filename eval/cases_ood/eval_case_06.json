@@ -1,0 +1,182 @@
+{
+  "case_id": "eval_case_06",
+  "fictional_name": "Kenji W.",
+  "demographics": {
+    "age": 24,
+    "gender": "man",
+    "background": "junior structural engineer"
+  },
+  "primary_conditions": [
+    "SOCIAL_ANXIETY"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "Naturalistic OOD case: Kenji W., social anxiety improving.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Whenever I have to speak up in design reviews or eat lunch with people I don't know well, I get intensely uneasy. I'm convinced they'll notice my voice wobbling and think I'm incompetent.",
+        "Almost every time I'm put on the spot my ears burn red and my hands shake, so I've been skipping team lunches and emailing updates instead of presenting.",
+        "I know logically nobody is grading my small talk, but I've been dodging these situations for over a year and my manager flagged it in my review."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "SOCIAL_ANXIETY"
+        ],
+        "conditions": {
+          "SOCIAL_ANXIETY": {
+            "criteria_status": {
+              "soc_1": "met",
+              "soc_2": "met",
+              "soc_3": "met",
+              "soc_4": "met",
+              "soc_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0
+            ],
+            "raw": 10
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "I forced myself to ask one question in the design review! My face still flushed and I was terrified of sounding foolish, but I didn't skip it.",
+        "I'm still avoiding the cafeteria with new coworkers, though.",
+        "Still feels disproportionate, and it's still holding me back at work."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "SOCIAL_ANXIETY"
+        ],
+        "conditions": {
+          "SOCIAL_ANXIETY": {
+            "criteria_status": {
+              "soc_1": "met",
+              "soc_2": "met",
+              "soc_3": "met",
+              "soc_4": "met",
+              "soc_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 7
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "I presented a five-minute slide deck and ate lunch with two teammates. I still got butterflies beforehand and worried a little about stumbling, but I stayed in the room.",
+        "Not dodging meetings anymore.",
+        "Feels much more manageable at work now."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "SOCIAL_ANXIETY"
+        ],
+        "conditions": {
+          "SOCIAL_ANXIETY": {
+            "criteria_status": {
+              "soc_1": "met",
+              "soc_2": "met",
+              "soc_3": "not_met",
+              "soc_4": "not_met",
+              "soc_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 50.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          }
+        }
+      }
+    }
+  ]
+}

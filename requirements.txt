@@ -1,0 +1,44 @@
+# Core ML & Training Stack (Python 3.11 recommended; install CUDA PyTorch wheel first)
+# Example for CUDA 12.1:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu121
+#
+# Versions tested locally (CPU smoke test of train/common.py, transformers 5.24.1 / trl 1.19.0 /
+# peft 0.22.0 / accelerate 1.16.0). The GPU run has NOT been executed yet; if pip resolves a
+# different major version on the remote desktop, run `python scripts/run_remote_training.py --stage smoke`
+# first and report the error.
+torch>=2.3.0
+transformers>=5.0.0
+peft>=0.15.0
+trl>=1.0.0
+accelerate>=1.0.0
+datasets>=3.0.0
+bitsandbytes>=0.46.0
+safetensors>=0.4.5
+sentencepiece>=0.2.0
+protobuf>=4.25.0
+
+# App, Validation, Storage & UI
+pydantic>=2.7.0
+gradio>=4.44.0
+cryptography>=42.0.0
+PyYAML>=6.0.1
+
+# Data, Evaluation & Plotting
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+scipy>=1.13.0
+matplotlib>=3.9.0
+tqdm>=4.66.0
+tensorboard>=2.17.0
+psutil>=6.0.0
+
+# Testing
+pytest>=8.2.0
+
+# Optional Accelerators & Offline Serving (install per hardware / OS)
+# unsloth                # 2x faster QLoRA training & lower VRAM (Linux/WSL2)
+# vllm>=0.6.0            # High-throughput local GPU serving (Linux/WSL2)
+# llama-cpp-python       # Local GGUF inference on CPU or GPU (Windows/Linux/macOS)
+# outlines>=0.1.0        # Constrained JSON decoding for assessor output
+# wandb                  # Optional experiment tracking (TensorBoard is default)

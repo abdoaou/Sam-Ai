@@ -1,0 +1,177 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "note": "Public-domain / open-research clinical screening instruments scored deterministically in app/scales.py."
+  },
+  "scales": {
+    "PHQ-9": {
+      "id": "PHQ-9",
+      "name": "Patient Health Questionnaire-9 (Depression Screen)",
+      "timeframe": "Over the last 2 weeks",
+      "min_item_score": 0,
+      "max_item_score": 3,
+      "max_score": 27,
+      "response_labels": {
+        "0": "Not at all",
+        "1": "Several days",
+        "2": "More than half the days",
+        "3": "Nearly every day"
+      },
+      "items": [
+        {"id": "phq1", "text": "Little interest or pleasure in doing things"},
+        {"id": "phq2", "text": "Feeling down, depressed, or hopeless"},
+        {"id": "phq3", "text": "Trouble falling or staying asleep, or sleeping too much"},
+        {"id": "phq4", "text": "Feeling tired or having little energy"},
+        {"id": "phq5", "text": "Poor appetite or overeating"},
+        {"id": "phq6", "text": "Feeling bad about yourself or that you are a failure or have let yourself or your family down"},
+        {"id": "phq7", "text": "Trouble concentrating on things such as reading or watching television"},
+        {"id": "phq8", "text": "Moving or speaking noticeably slowly, or the opposite — being fidgety or restless"},
+        {"id": "phq9", "text": "Thoughts that you would be better off dead or of hurting yourself in some way", "safety_item": true}
+      ],
+      "severity_bands": [
+        {"min": 0, "max": 4, "band": "Minimal"},
+        {"min": 5, "max": 9, "band": "Mild"},
+        {"min": 10, "max": 14, "band": "Moderate"},
+        {"min": 15, "max": 19, "band": "Moderately Severe"},
+        {"min": 20, "max": 27, "band": "Severe"}
+      ],
+      "clinical_cutoff": 10
+    },
+    "GAD-7": {
+      "id": "GAD-7",
+      "name": "Generalized Anxiety Disorder-7 (Anxiety Screen)",
+      "timeframe": "Over the last 2 weeks",
+      "min_item_score": 0,
+      "max_item_score": 3,
+      "max_score": 21,
+      "response_labels": {
+        "0": "Not at all",
+        "1": "Several days",
+        "2": "More than half the days",
+        "3": "Nearly every day"
+      },
+      "items": [
+        {"id": "gad1", "text": "Feeling nervous, anxious, or on edge"},
+        {"id": "gad2", "text": "Not being able to stop or control worrying"},
+        {"id": "gad3", "text": "Worrying too much about different things"},
+        {"id": "gad4", "text": "Trouble relaxing"},
+        {"id": "gad5", "text": "Being so restless that it is hard to sit still"},
+        {"id": "gad6", "text": "Becoming easily annoyed or irritable"},
+        {"id": "gad7", "text": "Feeling afraid as if something awful might happen"}
+      ],
+      "severity_bands": [
+        {"min": 0, "max": 4, "band": "Minimal"},
+        {"min": 5, "max": 9, "band": "Mild"},
+        {"min": 10, "max": 14, "band": "Moderate"},
+        {"min": 15, "max": 21, "band": "Severe"}
+      ],
+      "clinical_cutoff": 10
+    },
+    "PCL-5": {
+      "id": "PCL-5",
+      "name": "PTSD Checklist for DSM-5 (20-Item Trauma Screen)",
+      "timeframe": "In the past month",
+      "min_item_score": 0,
+      "max_item_score": 4,
+      "max_score": 80,
+      "response_labels": {
+        "0": "Not at all",
+        "1": "A little bit",
+        "2": "Moderately",
+        "3": "Quite a bit",
+        "4": "Extremely"
+      },
+      "items": [
+        {"id": "pcl1", "text": "Repeated, disturbing, and unwanted memories of the stressful experience"},
+        {"id": "pcl2", "text": "Repeated, disturbing dreams of the stressful experience"},
+        {"id": "pcl3", "text": "Suddenly feeling or acting as if the stressful experience were happening again"},
+        {"id": "pcl4", "text": "Feeling very upset when something reminded you of the stressful experience"},
+        {"id": "pcl5", "text": "Having strong physical reactions when reminded of the stressful experience"},
+        {"id": "pcl6", "text": "Avoiding memories, thoughts, or feelings related to the stressful experience"},
+        {"id": "pcl7", "text": "Avoiding external reminders of the stressful experience"},
+        {"id": "pcl8", "text": "Trouble remembering important parts of the stressful experience"},
+        {"id": "pcl9", "text": "Having strong negative beliefs about yourself, other people, or the world"},
+        {"id": "pcl10", "text": "Blaming yourself or someone else for the stressful experience or what happened after it"},
+        {"id": "pcl11", "text": "Having strong negative feelings such as fear, horror, anger, guilt, or shame"},
+        {"id": "pcl12", "text": "Loss of interest in activities that you used to enjoy"},
+        {"id": "pcl13", "text": "Feeling distant or cut off from other people"},
+        {"id": "pcl14", "text": "Trouble experiencing positive feelings"},
+        {"id": "pcl15", "text": "Irritable behavior, angry outbursts, or acting aggressively"},
+        {"id": "pcl16", "text": "Taking too many risks or doing things that could cause you harm"},
+        {"id": "pcl17", "text": "Being superalert or watchful or on guard"},
+        {"id": "pcl18", "text": "Feeling jumpy or easily startled"},
+        {"id": "pcl19", "text": "Having difficulty concentrating"},
+        {"id": "pcl20", "text": "Trouble falling or staying asleep"}
+      ],
+      "severity_bands": [
+        {"min": 0, "max": 19, "band": "Minimal"},
+        {"min": 20, "max": 30, "band": "Mild / Subthreshold"},
+        {"min": 31, "max": 49, "band": "Moderate / Probable Screen"},
+        {"min": 50, "max": 80, "band": "Severe"}
+      ],
+      "clinical_cutoff": 31
+    },
+    "ISI": {
+      "id": "ISI",
+      "name": "Insomnia Severity Index",
+      "timeframe": "Over the last 2 weeks",
+      "min_item_score": 0,
+      "max_item_score": 4,
+      "max_score": 28,
+      "response_labels": {
+        "0": "None / Very satisfied",
+        "1": "Mild / Satisfied",
+        "2": "Moderate / Moderately satisfied",
+        "3": "Severe / Dissatisfied",
+        "4": "Very severe / Very dissatisfied"
+      },
+      "items": [
+        {"id": "isi1", "text": "Difficulty falling asleep"},
+        {"id": "isi2", "text": "Difficulty staying asleep"},
+        {"id": "isi3", "text": "Problems waking up too early"},
+        {"id": "isi4", "text": "Dissatisfaction with current sleep pattern"},
+        {"id": "isi5", "text": "Noticeability of sleep problem impairing quality of life"},
+        {"id": "isi6", "text": "Worry or distress about current sleep problem"},
+        {"id": "isi7", "text": "Interference of sleep problem with daily functioning"}
+      ],
+      "severity_bands": [
+        {"min": 0, "max": 7, "band": "No Clinically Significant Insomnia"},
+        {"min": 8, "max": 14, "band": "Subthreshold Insomnia"},
+        {"min": 15, "max": 21, "band": "Clinical Insomnia (Moderate)"},
+        {"min": 22, "max": 28, "band": "Clinical Insomnia (Severe)"}
+      ],
+      "clinical_cutoff": 15
+    },
+    "ASRS": {
+      "id": "ASRS",
+      "name": "Adult ADHD Self-Report Scale (ASRS-v1.1 Part A Screener)",
+      "timeframe": "Over the past 6 months",
+      "min_item_score": 0,
+      "max_item_score": 4,
+      "max_score": 24,
+      "response_labels": {
+        "0": "Never",
+        "1": "Rarely",
+        "2": "Sometimes",
+        "3": "Often",
+        "4": "Very Often"
+      },
+      "items": [
+        {"id": "asrs1", "text": "Difficulty wrapping up final details of a project once the challenging parts are done", "positive_threshold": 2},
+        {"id": "asrs2", "text": "Difficulty getting things in order when a task requires organization", "positive_threshold": 2},
+        {"id": "asrs3", "text": "Problems remembering appointments or obligations", "positive_threshold": 2},
+        {"id": "asrs4", "text": "Avoiding or delaying starting tasks that require a lot of thought", "positive_threshold": 3},
+        {"id": "asrs5", "text": "Fidgeting or squirming with hands or feet when seated for a long time", "positive_threshold": 3},
+        {"id": "asrs6", "text": "Feeling overly active and compelled to do things, as if driven by a motor", "positive_threshold": 3}
+      ],
+      "severity_bands": [
+        {"min": 0, "max": 9, "band": "Low Likelihood"},
+        {"min": 10, "max": 13, "band": "Mild / Borderline"},
+        {"min": 14, "max": 17, "band": "Moderate / Elevated"},
+        {"min": 18, "max": 24, "band": "High Likelihood"}
+      ],
+      "clinical_cutoff": 14,
+      "positive_item_cutoff": 4
+    }
+  }
+}

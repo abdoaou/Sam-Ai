@@ -1,0 +1,185 @@
+{
+  "case_id": "eval_case_10",
+  "fictional_name": "Jordan L.",
+  "demographics": {
+    "age": 26,
+    "gender": "non-binary person",
+    "background": "UX researcher"
+  },
+  "primary_conditions": [
+    "ADHD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "You are Jordan L., a 26-year-old non-binary person working as a UX researcher. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, I zone out halfway through meetings and keep making careless typos on routine tasks. my desk and calendar are chaotic, I miss deadlines, and starting multi-step projects feels like pulling teeth.",
+        "Also, any background noise pulls me completely off track and I misplace my keys and wallet every week. I constantly tap my foot, fidget, and feel like an internal motor won't let me sit still. I blurt out answers before people finish speaking and make impulsive purchases without thinking.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "met",
+              "adhd_5": "met",
+              "adhd_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, I zone out halfway through meetings and keep making careless typos on routine tasks. my desk and calendar are chaotic, I miss deadlines, and starting multi-step projects feels like pulling teeth.",
+        "Also, any background noise pulls me completely off track and I misplace my keys and wallet every week. I constantly tap my foot, fidget, and feel like an internal motor won't let me sit still. I blurt out answers before people finish speaking and make impulsive purchases without thinking.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "met",
+              "adhd_5": "met",
+              "adhd_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, I zone out halfway through meetings and keep making careless typos on routine tasks. my desk and calendar are chaotic, I miss deadlines, and starting multi-step projects feels like pulling teeth.",
+        "Also, any background noise pulls me completely off track and I misplace my keys and wallet every week. I constantly tap my foot, fidget, and feel like an internal motor won't let me sit still. I blurt out answers before people finish speaking and make impulsive purchases without thinking.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "met",
+              "adhd_5": "met",
+              "adhd_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

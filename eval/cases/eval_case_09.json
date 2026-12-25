@@ -1,0 +1,182 @@
+{
+  "case_id": "eval_case_09",
+  "fictional_name": "Owen P.",
+  "demographics": {
+    "age": 29,
+    "gender": "man",
+    "background": "quality assurance chemist"
+  },
+  "primary_conditions": [
+    "OCD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "worsening",
+  "patient_prompt": "You are Owen P., a 29-year-old man working as a quality assurance chemist. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, disturbing, unwanted thoughts about contamination or accidentally leaving the stove on barge into my head constantly.",
+        "Also, I try desperately to push those thoughts away or cancel them out with a safe thought.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "OCD"
+        ],
+        "conditions": {
+          "OCD": {
+            "criteria_status": {
+              "ocd_1": "met",
+              "ocd_2": "met",
+              "ocd_3": "not_met",
+              "ocd_4": "not_met",
+              "ocd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 50.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, disturbing, unwanted thoughts about contamination or accidentally leaving the stove on barge into my head constantly.",
+        "Also, I try desperately to push those thoughts away or cancel them out with a safe thought. I end up checking the door lock and stove knobs seven times in a strict sequence or washing until my skin is raw.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "OCD"
+        ],
+        "conditions": {
+          "OCD": {
+            "criteria_status": {
+              "ocd_1": "met",
+              "ocd_2": "met",
+              "ocd_3": "met",
+              "ocd_4": "not_met",
+              "ocd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 75.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, disturbing, unwanted thoughts about contamination or accidentally leaving the stove on barge into my head constantly. I try desperately to push those thoughts away or cancel them out with a safe thought.",
+        "Also, I end up checking the door lock and stove knobs seven times in a strict sequence or washing until my skin is raw. I know logically that counting or re-checking won't actually prevent a disaster, yet I feel forced to do it for relief.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "OCD"
+        ],
+        "conditions": {
+          "OCD": {
+            "criteria_status": {
+              "ocd_1": "met",
+              "ocd_2": "met",
+              "ocd_3": "met",
+              "ocd_4": "met",
+              "ocd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          }
+        }
+      }
+    }
+  ]
+}

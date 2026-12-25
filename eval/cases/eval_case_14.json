@@ -1,0 +1,228 @@
+{
+  "case_id": "eval_case_14",
+  "fictional_name": "Victor A.",
+  "demographics": {
+    "age": 45,
+    "gender": "man",
+    "background": "fire safety inspector"
+  },
+  "primary_conditions": [
+    "PTSD",
+    "INSOMNIA"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "You are Victor A., a 45-year-old man working as a fire safety inspector. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, ever since the serious highway crash I survived a few months ago I have not been the same. I get vivid flashbacks and jarring nightmares that make me feel like it is happening again.",
+        "Also, I take long detours to avoid that intersection and refuse to talk or think about what happened. since then I feel emotionally numb, detached from friends, and unable to trust anyone. I am constantly scanning exits, jump at sudden noises, and cannot relax or sleep soundly.",
+        "For session 1, most nights I lie awake in bed for over an hour struggling to fall asleep.",
+        "Also, I wake up two or three times in the middle of the night and stare at the clock trying to drift back off. I keep waking up around 4:30am way before my alarm and cannot fall back asleep at all.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD",
+          "INSOMNIA"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "met",
+              "ptsd_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          },
+          "INSOMNIA": {
+            "criteria_status": {
+              "ins_1": "met",
+              "ins_2": "met",
+              "ins_3": "met",
+              "ins_4": "not_met",
+              "ins_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, ever since the serious highway crash I survived a few months ago I have not been the same. I get vivid flashbacks and jarring nightmares that make me feel like it is happening again.",
+        "Also, I take long detours to avoid that intersection and refuse to talk or think about what happened. since then I feel emotionally numb, detached from friends, and unable to trust anyone.",
+        "For session 2, most nights I lie awake in bed for over an hour struggling to fall asleep.",
+        "Also, I wake up two or three times in the middle of the night and stare at the clock trying to drift back off.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD",
+          "INSOMNIA"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "met",
+              "ptsd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          },
+          "INSOMNIA": {
+            "criteria_status": {
+              "ins_1": "met",
+              "ins_2": "met",
+              "ins_3": "not_met",
+              "ins_4": "not_met",
+              "ins_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 66.7
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, ever since the serious highway crash I survived a few months ago I have not been the same.",
+        "Also, I get vivid flashbacks and jarring nightmares that make me feel like it is happening again. I take long detours to avoid that intersection and refuse to talk or think about what happened.",
+        "For session 3, most nights I lie awake in bed for over an hour struggling to fall asleep.",
+        "Also, Those symptoms have stayed noticeable through the week.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD",
+          "INSOMNIA"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "not_met",
+              "ptsd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 60.0
+          },
+          "INSOMNIA": {
+            "criteria_status": {
+              "ins_1": "met",
+              "ins_2": "not_met",
+              "ins_3": "not_met",
+              "ins_4": "not_met",
+              "ins_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 33.3
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

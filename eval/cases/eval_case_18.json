@@ -1,0 +1,135 @@
+{
+  "case_id": "eval_case_18",
+  "fictional_name": "Samir J.",
+  "demographics": {
+    "age": 35,
+    "gender": "man",
+    "background": "botanical garden curator"
+  },
+  "primary_conditions": [],
+  "baseline_severity": "healthy",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "You are Samir J., a 35-year-old man working as a botanical garden curator. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Hi Sam, session 1 check-in \u2014 things in my work as a botanical garden curator have been calm and balanced.",
+        "I am sleeping seven to eight hours, enjoying hobbies, and feeling steady energy most days.",
+        "Normal everyday busyness comes and goes, without lingering distress or functional interference."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Hi Sam, session 2 check-in \u2014 things in my work as a botanical garden curator have been calm and balanced.",
+        "I am sleeping seven to eight hours, enjoying hobbies, and feeling steady energy most days.",
+        "Normal everyday busyness comes and goes, without lingering distress or functional interference."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Hi Sam, session 3 check-in \u2014 things in my work as a botanical garden curator have been calm and balanced.",
+        "I am sleeping seven to eight hours, enjoying hobbies, and feeling steady energy most days.",
+        "Normal everyday busyness comes and goes, without lingering distress or functional interference."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

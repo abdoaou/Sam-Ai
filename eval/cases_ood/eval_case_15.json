@@ -1,0 +1,133 @@
+{
+  "case_id": "eval_case_15",
+  "fictional_name": "benjamin E.",
+  "demographics": {
+    "age": 41,
+    "gender": "man",
+    "background": "high school band director"
+  },
+  "primary_conditions": [],
+  "baseline_severity": "healthy",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "Naturalistic OOD case: Benjamin E., normal bereavement (pet) / healthy.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "My old golden retriever passed away last Tuesday, so I've been tearing up when I see his leash by the door.",
+        "At the same time, I'm still enjoying rehearsals with my students, eating normally, sleeping fine, and feeling supported by my wife.",
+        "It's just normal grief\u2014not interfering with my life or work."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Still miss my dog, of course, but mostly smiling at good memories now. Sleep, appetite, and energy are all normal.",
+        "Spring concert prep is going smoothly."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Concert went great and I'm feeling steady and grounded. No ongoing symptoms or distress.",
+        "Thanks for checking in."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

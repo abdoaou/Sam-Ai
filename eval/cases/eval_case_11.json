@@ -1,0 +1,182 @@
+{
+  "case_id": "eval_case_11",
+  "fictional_name": "Priya N.",
+  "demographics": {
+    "age": 48,
+    "gender": "woman",
+    "background": "civil engineering manager"
+  },
+  "primary_conditions": [
+    "INSOMNIA"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "You are Priya N., a 48-year-old woman working as a civil engineering manager. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, most nights I lie awake in bed for over an hour struggling to fall asleep.",
+        "Also, I wake up two or three times in the middle of the night and stare at the clock trying to drift back off. I keep waking up around 4:30am way before my alarm and cannot fall back asleep at all.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "INSOMNIA"
+        ],
+        "conditions": {
+          "INSOMNIA": {
+            "criteria_status": {
+              "ins_1": "met",
+              "ins_2": "met",
+              "ins_3": "met",
+              "ins_4": "not_met",
+              "ins_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, most nights I lie awake in bed for over an hour struggling to fall asleep.",
+        "Also, I wake up two or three times in the middle of the night and stare at the clock trying to drift back off.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "INSOMNIA"
+        ],
+        "conditions": {
+          "INSOMNIA": {
+            "criteria_status": {
+              "ins_1": "met",
+              "ins_2": "met",
+              "ins_3": "not_met",
+              "ins_4": "not_met",
+              "ins_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 66.7
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, most nights I lie awake in bed for over an hour struggling to fall asleep.",
+        "Also, Those symptoms have stayed noticeable through the week.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "INSOMNIA"
+        ],
+        "conditions": {
+          "INSOMNIA": {
+            "criteria_status": {
+              "ins_1": "met",
+              "ins_2": "not_met",
+              "ins_3": "not_met",
+              "ins_4": "not_met",
+              "ins_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 33.3
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

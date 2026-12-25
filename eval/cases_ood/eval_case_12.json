@@ -1,0 +1,243 @@
+{
+  "case_id": "eval_case_12",
+  "fictional_name": "Nora H.",
+  "demographics": {
+    "age": 34,
+    "gender": "woman",
+    "background": "high school biology teacher"
+  },
+  "primary_conditions": [
+    "MDD",
+    "GAD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "Naturalistic OOD case: Nora H., comorbid MDD + GAD improving.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Since the start of the semester\u2014about seven months\u2014I've been worrying nonstop about lesson plans, student grades, and my parents' health, and I can't turn the worrying off. My shoulders are permanently knotted and I'm on edge all day.",
+        "Over the last two months a heavy sadness also settled in. I stopped caring about gardening and book club, I'm exhausted all the time, sleeping badly, and feeling guilty like I'm failing my students.",
+        "My concentration is shot in class and grading takes twice as long\u2014it's really affecting my teaching."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD",
+          "GAD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "met",
+              "mdd_3": "not_met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "met",
+              "mdd_8": "met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          },
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "met",
+              "gad_5": "met",
+              "gad_6": "not_met",
+              "gad_7": "met",
+              "gad_8": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 15
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0
+            ],
+            "raw": 14
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "A little better this week\u2014I went back to book club and actually enjoyed it, and my guilt isn't as loud.",
+        "Still feeling downcast some days, still fretting about work and family with tight shoulders, and still waking up tired.",
+        "Grading is still slower than usual, though I'm keeping up."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD",
+          "GAD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "not_met",
+              "mdd_3": "not_met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "not_met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 60.0
+          },
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "not_met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "met",
+              "gad_8": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 9
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 9
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Much better week overall. My mood feels normal again, I'm gardening, and sleeping through the night.",
+        "I still worry a little before parent-teacher night and notice mild shoulder tension, but it's easy to shake off.",
+        "Teaching feels enjoyable again."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD",
+          "GAD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "not_met",
+              "mdd_2": "not_met",
+              "mdd_3": "not_met",
+              "mdd_4": "not_met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "not_met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 20.0
+          },
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "not_met",
+              "gad_3": "not_met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 40.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    }
+  ]
+}

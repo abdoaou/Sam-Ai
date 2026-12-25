@@ -1,0 +1,185 @@
+{
+  "case_id": "eval_case_09",
+  "fictional_name": "Toby R.",
+  "demographics": {
+    "age": 31,
+    "gender": "man",
+    "background": "freelance industrial designer"
+  },
+  "primary_conditions": [
+    "ADHD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "Naturalistic OOD case: Toby R., lifelong ADHD.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Ever since grade school my report cards said 'bright but disorganized and talks out of turn.' Nothing changed as an adult\u2014it hits me at my studio and at home.",
+        "I miss tiny spec numbers on CAD drawings, leave three client prototypes half-built while jumping to a new idea, and misplace my wallet or calipers daily.",
+        "In meetings my leg bounces nonstop and I blurt out answers before the client finishes their sentence. I've missed two invoice deadlines this month."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "met",
+              "adhd_5": "met",
+              "adhd_6": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Same pattern this week\u2014made a careless measurement slip on a quote, lost my keys twice, and still can't sit through a Zoom call without fidgeting.",
+        "I interrupted my collaborator twice without meaning to, and my desk is buried in half-finished sketches.",
+        "It's been this way since I was eight and it's still costing me client hours."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "met",
+              "adhd_5": "met",
+              "adhd_6": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Still the exact same lifelong mix\u2014distracted by every notification, procrastinating on taxes, tapping my foot, and impulse-buying tools I don't need.",
+        "Happens at home and with clients alike, just like when I was a kid.",
+        "Definitely still getting in the way of running my business."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "met",
+              "adhd_5": "met",
+              "adhd_6": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    }
+  ]
+}

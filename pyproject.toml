@@ -1,0 +1,14 @@
+[project]
+name = "sam-clinical-interview-llm"
+version = "0.1.0"
+description = "Sam - Locally Fine-Tuned Clinical-Interview LLM (Research Prototype)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

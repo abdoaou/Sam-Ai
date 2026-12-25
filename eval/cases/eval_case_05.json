@@ -1,0 +1,191 @@
+{
+  "case_id": "eval_case_05",
+  "fictional_name": "Chloe W.",
+  "demographics": {
+    "age": 27,
+    "gender": "woman",
+    "background": "product operations lead"
+  },
+  "primary_conditions": [
+    "GAD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "You are Chloe W., a 27-year-old woman working as a product operations lead. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, I worry nonstop about work mistakes, rent, my parents' health, and minor errands. once the worry spiral starts I genuinely cannot switch it off no matter how hard I try.",
+        "Also, I feel keyed up, restless, and constantly on edge all afternoon. carrying all that mental tension leaves me completely worn out by evening. when I am worried my mind goes totally blank during meetings.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "met",
+              "gad_5": "met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0
+            ],
+            "raw": 15
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, I worry nonstop about work mistakes, rent, my parents' health, and minor errands. once the worry spiral starts I genuinely cannot switch it off no matter how hard I try.",
+        "Also, I feel keyed up, restless, and constantly on edge all afternoon. carrying all that mental tension leaves me completely worn out by evening.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, I worry nonstop about work mistakes, rent, my parents' health, and minor errands.",
+        "Also, once the worry spiral starts I genuinely cannot switch it off no matter how hard I try. I feel keyed up, restless, and constantly on edge all afternoon.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 60.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "case_id": "eval_case_04",
+  "fictional_name": "Daniel O.",
+  "demographics": {
+    "age": 32,
+    "gender": "man",
+    "background": "supply chain analyst"
+  },
+  "primary_conditions": [
+    "GAD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "Naturalistic OOD case: Daniel O., GAD improving.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For the past eight months my brain has been running worst-case scenarios nonstop\u2014rent, my mom's blood pressure, whether my team is about to get restructured. Even when I tell myself to drop it, it just keeps looping.",
+        "My neck and jaw are sore from clenching all day, I feel keyed up like I drank four espressos, and I've been snapping at my partner over tiny things.",
+        "By evening I'm wiped out from being on edge, and then I lie awake rehashing tomorrow's emails. It's definitely hurting my focus at work."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "met",
+              "gad_5": "met",
+              "gad_6": "met",
+              "gad_7": "met",
+              "gad_8": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              1,
+              0
+            ],
+            "raw": 16
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "The scheduled worry-time exercise helped a bit\u2014I'm not snapping at my partner as much, and my sleep was actually okay four nights this week.",
+        "Still, I'm fretting over finances and work most days and struggling to shut it off, and my shoulders stay tight.",
+        "It's been going on most of the year and still slows me down at the office."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 9
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Much calmer week. I still catch myself overthinking bills once in a while, and my shoulders get a little stiff before big meetings, but I can actually put it down now.",
+        "Sleeping through the night and not feeling irritable or worn out anymore.",
+        "Work feels steady again."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "not_met",
+              "gad_3": "not_met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 40.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    }
+  ]
+}

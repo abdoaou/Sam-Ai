@@ -1,0 +1,135 @@
+{
+  "case_id": "eval_case_19",
+  "fictional_name": "Grace E.",
+  "demographics": {
+    "age": 42,
+    "gender": "woman",
+    "background": "violin instructor"
+  },
+  "primary_conditions": [],
+  "baseline_severity": "healthy",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "You are Grace E., a 42-year-old woman working as a violin instructor. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Hi Sam, session 1 check-in \u2014 things in my work as a violin instructor have been calm and balanced.",
+        "I am sleeping seven to eight hours, enjoying hobbies, and feeling steady energy most days.",
+        "Normal everyday busyness comes and goes, without lingering distress or functional interference."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Hi Sam, session 2 check-in \u2014 things in my work as a violin instructor have been calm and balanced.",
+        "I am sleeping seven to eight hours, enjoying hobbies, and feeling steady energy most days.",
+        "Normal everyday busyness comes and goes, without lingering distress or functional interference."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Hi Sam, session 3 check-in \u2014 things in my work as a violin instructor have been calm and balanced.",
+        "I am sleeping seven to eight hours, enjoying hobbies, and feeling steady energy most days.",
+        "Normal everyday busyness comes and goes, without lingering distress or functional interference."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

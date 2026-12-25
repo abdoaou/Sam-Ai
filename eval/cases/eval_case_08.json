@@ -1,0 +1,182 @@
+{
+  "case_id": "eval_case_08",
+  "fictional_name": "Elena V.",
+  "demographics": {
+    "age": 41,
+    "gender": "woman",
+    "background": "paramedic dispatcher"
+  },
+  "primary_conditions": [
+    "PTSD"
+  ],
+  "baseline_severity": "severe",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "You are Elena V., a 41-year-old woman working as a paramedic dispatcher. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, ever since the serious highway crash I survived a few months ago I have not been the same. I get vivid flashbacks and jarring nightmares that make me feel like it is happening again.",
+        "Also, I take long detours to avoid that intersection and refuse to talk or think about what happened. since then I feel emotionally numb, detached from friends, and unable to trust anyone. I am constantly scanning exits, jump at sudden noises, and cannot relax or sleep soundly.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "met",
+              "ptsd_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, ever since the serious highway crash I survived a few months ago I have not been the same. I get vivid flashbacks and jarring nightmares that make me feel like it is happening again.",
+        "Also, I take long detours to avoid that intersection and refuse to talk or think about what happened. since then I feel emotionally numb, detached from friends, and unable to trust anyone.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "met",
+              "ptsd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, ever since the serious highway crash I survived a few months ago I have not been the same.",
+        "Also, I get vivid flashbacks and jarring nightmares that make me feel like it is happening again. I take long detours to avoid that intersection and refuse to talk or think about what happened.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "not_met",
+              "ptsd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 60.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

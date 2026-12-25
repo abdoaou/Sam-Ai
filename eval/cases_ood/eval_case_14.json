@@ -1,0 +1,133 @@
+{
+  "case_id": "eval_case_14",
+  "fictional_name": "Priya V.",
+  "demographics": {
+    "age": 33,
+    "gender": "woman",
+    "background": "landscape architect"
+  },
+  "primary_conditions": [],
+  "baseline_severity": "healthy",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "Naturalistic OOD case: Priya V., healthy control with negation traps.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Just doing a wellness check-in. I'm not depressed, not anxious, and I don't have panic attacks or intrusive thoughts\u2014honestly life has been pretty great.",
+        "My legs are sore and I'm tired today only because I hiked twelve miles yesterday, and I slept eight solid hours last night.",
+        "Work is busy in a fun way, and I'm enjoying time with friends."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Still doing really well. Good appetite, steady focus, no lingering worry or low mood.",
+        "I'm looking forward to visiting my brother next weekend."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Had a lovely trip, sleeping well, energy is strong, and work feels balanced.",
+        "No concerns to flag."
+      ],
+      "ground_truth": {
+        "primary_conditions": [],
+        "conditions": {},
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

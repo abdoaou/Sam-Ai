@@ -1,0 +1,189 @@
+{
+  "case_id": "eval_case_13",
+  "fictional_name": "Omar L.",
+  "demographics": {
+    "age": 27,
+    "gender": "man",
+    "background": "product photographer"
+  },
+  "primary_conditions": [
+    "GAD"
+  ],
+  "baseline_severity": "subclinical",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "Naturalistic OOD case: Omar L., brief 4-day situational anxiety (subclinical).",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "This literally just started four days ago before a big client shoot\u2014I've been worrying about lighting, weather, and budgets and feeling a bit wound up.",
+        "My shoulders are a little tense and it took longer to fall asleep last night.",
+        "It hasn't lasted very long at all, and I'm still getting all my prep done without any real problem."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "not_met",
+              "gad_3": "met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "met",
+              "gad_8": "met"
+            },
+            "duration_met": false,
+            "impairment_present": false,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 5
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "The shoot went fine! I'm still a tiny bit keyed up waiting for client feedback, but sleeping normally again.",
+        "Everything at work and home is running smoothly."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "not_met",
+              "gad_3": "met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": false,
+            "impairment_present": false,
+            "expected_pct": 40.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Client loved the photos, so the tension is completely gone. Just a brief stressful week.",
+        "Feeling totally back to baseline."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "GAD"
+        ],
+        "conditions": {
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "not_met",
+              "gad_2": "not_met",
+              "gad_3": "not_met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": false,
+            "impairment_present": false,
+            "expected_pct": 0.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

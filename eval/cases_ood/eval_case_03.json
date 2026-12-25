@@ -1,0 +1,188 @@
+{
+  "case_id": "eval_case_03",
+  "fictional_name": "helen K.",
+  "demographics": {
+    "age": 47,
+    "gender": "woman",
+    "background": "university archivist"
+  },
+  "primary_conditions": [
+    "PDD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "Naturalistic OOD case: Helen K., persistent low-grade depression for 3+ years.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "This isn't a sudden crash\u2014I've just had this quiet, low-grade gloom sitting in the background since 2023. I can't remember a two-month stretch where I actually felt upbeat.",
+        "I'm chronically tired no matter how early I go to bed, my sleep is patchy, and I'm constantly harsh on myself for not accomplishing more.",
+        "Honestly I don't really expect things to get brighter; I just plod through cataloging at the library and go home drained."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PDD"
+        ],
+        "conditions": {
+          "PDD": {
+            "criteria_status": {
+              "pdd_1": "met",
+              "pdd_2": "not_met",
+              "pdd_3": "met",
+              "pdd_4": "met",
+              "pdd_5": "met",
+              "pdd_6": "not_met",
+              "pdd_7": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 11
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Pretty much the same steady gray as last time. Years of feeling this way makes it hard to imagine anything different.",
+        "My energy is still flat, I'm sleeping poorly, and I still put myself down over tiny mistakes at the archive.",
+        "I get my work done, but my social life has basically dried up because I'm too worn down."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PDD"
+        ],
+        "conditions": {
+          "PDD": {
+            "criteria_status": {
+              "pdd_1": "met",
+              "pdd_2": "not_met",
+              "pdd_3": "met",
+              "pdd_4": "met",
+              "pdd_5": "met",
+              "pdd_6": "not_met",
+              "pdd_7": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 11
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "No big change\u2014still that same multi-year heaviness and pessimism about the future.",
+        "Still tired all afternoon, patchy sleep, and low confidence in myself.",
+        "It's been over three years like this and it quietly shrinks my whole week."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PDD"
+        ],
+        "conditions": {
+          "PDD": {
+            "criteria_status": {
+              "pdd_1": "met",
+              "pdd_2": "not_met",
+              "pdd_3": "met",
+              "pdd_4": "met",
+              "pdd_5": "met",
+              "pdd_6": "not_met",
+              "pdd_7": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 10
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    }
+  ]
+}

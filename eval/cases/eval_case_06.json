@@ -1,0 +1,185 @@
+{
+  "case_id": "eval_case_06",
+  "fictional_name": "Liam B.",
+  "demographics": {
+    "age": 34,
+    "gender": "man",
+    "background": "regional sales planner"
+  },
+  "primary_conditions": [
+    "PANIC"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "You are Liam B., a 34-year-old man working as a regional sales planner. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, out of nowhere a wave of intense terror hits me and peaks within a few minutes. my heart pounds out of my chest, my chest tightens, and I feel like I cannot catch my breath.",
+        "Also, I break into a cold sweat, start trembling, and get dizzy and nauseous during those episodes. in the middle of it I am terrified I am having a heart attack or losing control completely.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PANIC"
+        ],
+        "conditions": {
+          "PANIC": {
+            "criteria_status": {
+              "pan_1": "met",
+              "pan_2": "met",
+              "pan_3": "met",
+              "pan_4": "met",
+              "pan_5": "not_met",
+              "pan_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, out of nowhere a wave of intense terror hits me and peaks within a few minutes.",
+        "Also, my heart pounds out of my chest, my chest tightens, and I feel like I cannot catch my breath. I break into a cold sweat, start trembling, and get dizzy and nauseous during those episodes.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PANIC"
+        ],
+        "conditions": {
+          "PANIC": {
+            "criteria_status": {
+              "pan_1": "met",
+              "pan_2": "met",
+              "pan_3": "met",
+              "pan_4": "not_met",
+              "pan_5": "not_met",
+              "pan_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 75.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, out of nowhere a wave of intense terror hits me and peaks within a few minutes.",
+        "Also, my heart pounds out of my chest, my chest tightens, and I feel like I cannot catch my breath.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PANIC"
+        ],
+        "conditions": {
+          "PANIC": {
+            "criteria_status": {
+              "pan_1": "met",
+              "pan_2": "met",
+              "pan_3": "not_met",
+              "pan_4": "not_met",
+              "pan_5": "not_met",
+              "pan_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 50.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    }
+  ]
+}

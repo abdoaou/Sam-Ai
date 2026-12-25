@@ -1,0 +1,240 @@
+{
+  "case_id": "eval_case_15",
+  "fictional_name": "Rina H.",
+  "demographics": {
+    "age": 25,
+    "gender": "woman",
+    "background": "data journalism fellow"
+  },
+  "primary_conditions": [
+    "ADHD",
+    "GAD"
+  ],
+  "baseline_severity": "mild",
+  "scripted_trajectory": "worsening",
+  "patient_prompt": "You are Rina H., a 25-year-old woman working as a data journalism fellow. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, I zone out halfway through meetings and keep making careless typos on routine tasks.",
+        "Also, my desk and calendar are chaotic, I miss deadlines, and starting multi-step projects feels like pulling teeth.",
+        "For session 1, I worry nonstop about work mistakes, rent, my parents' health, and minor errands.",
+        "Also, once the worry spiral starts I genuinely cannot switch it off no matter how hard I try. I feel keyed up, restless, and constantly on edge all afternoon.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD",
+          "GAD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "not_met",
+              "adhd_4": "not_met",
+              "adhd_5": "not_met",
+              "adhd_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 50.0
+          },
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "not_met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 60.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, I zone out halfway through meetings and keep making careless typos on routine tasks.",
+        "Also, my desk and calendar are chaotic, I miss deadlines, and starting multi-step projects feels like pulling teeth. any background noise pulls me completely off track and I misplace my keys and wallet every week.",
+        "For session 2, I worry nonstop about work mistakes, rent, my parents' health, and minor errands. once the worry spiral starts I genuinely cannot switch it off no matter how hard I try.",
+        "Also, I feel keyed up, restless, and constantly on edge all afternoon. carrying all that mental tension leaves me completely worn out by evening.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD",
+          "GAD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "not_met",
+              "adhd_5": "not_met",
+              "adhd_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 75.0
+          },
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "met",
+              "gad_5": "not_met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, I zone out halfway through meetings and keep making careless typos on routine tasks. my desk and calendar are chaotic, I miss deadlines, and starting multi-step projects feels like pulling teeth.",
+        "Also, any background noise pulls me completely off track and I misplace my keys and wallet every week. I constantly tap my foot, fidget, and feel like an internal motor won't let me sit still.",
+        "For session 3, I worry nonstop about work mistakes, rent, my parents' health, and minor errands. once the worry spiral starts I genuinely cannot switch it off no matter how hard I try.",
+        "Also, I feel keyed up, restless, and constantly on edge all afternoon. carrying all that mental tension leaves me completely worn out by evening. when I am worried my mind goes totally blank during meetings.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "ADHD",
+          "GAD"
+        ],
+        "conditions": {
+          "ADHD": {
+            "criteria_status": {
+              "adhd_1": "met",
+              "adhd_2": "met",
+              "adhd_3": "met",
+              "adhd_4": "met",
+              "adhd_5": "not_met",
+              "adhd_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          },
+          "GAD": {
+            "criteria_status": {
+              "gad_1": "met",
+              "gad_2": "met",
+              "gad_3": "met",
+              "gad_4": "met",
+              "gad_5": "met",
+              "gad_6": "not_met",
+              "gad_7": "not_met",
+              "gad_8": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0
+            ],
+            "raw": 15
+          }
+        }
+      }
+    }
+  ]
+}

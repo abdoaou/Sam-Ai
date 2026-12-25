@@ -1,0 +1,185 @@
+{
+  "case_id": "eval_case_11",
+  "fictional_name": "Devon C.",
+  "demographics": {
+    "age": 30,
+    "gender": "man",
+    "background": "audio mastering engineer"
+  },
+  "primary_conditions": [
+    "BIPOLAR_II_SCREEN"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "worsening",
+  "patient_prompt": "Naturalistic OOD case: Devon C., hypomanic episode + prior depression.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Last month I had a three-week stretch where I felt deeply depressed and could barely leave the couch, and then a few days ago a switch flipped.",
+        "For the past two days I've been buzzing with energy and sleeping only four hours while feeling totally wired.",
+        "Nothing dangerous, just noticeably revved up compared to my normal self."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "BIPOLAR_II_SCREEN"
+        ],
+        "conditions": {
+          "BIPOLAR_II_SCREEN": {
+            "criteria_status": {
+              "bp2_1": "met",
+              "bp2_2": "met",
+              "bp2_3": "not_met",
+              "bp2_4": "not_met",
+              "bp2_5": "not_met",
+              "bp2_6": "met"
+            },
+            "duration_met": false,
+            "impairment_present": false,
+            "expected_pct": 75.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "It's day five of this high now\u2014I'm sleeping three hours a night and feel electric, like my brain is running at double speed.",
+        "My roommate said I've been talking a mile a minute and jumping between five business ideas, and I just dropped $1,800 on studio gear I didn't budget for.",
+        "Everyone around me noticed I'm acting way out of character, though I haven't needed a hospital or anything. This came right after that three-week depressive crash last month."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "BIPOLAR_II_SCREEN"
+        ],
+        "conditions": {
+          "BIPOLAR_II_SCREEN": {
+            "criteria_status": {
+              "bp2_1": "met",
+              "bp2_2": "met",
+              "bp2_3": "met",
+              "bp2_4": "met",
+              "bp2_5": "met",
+              "bp2_6": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 5
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Still super revved up on day six\u2014barely sleeping, thoughts racing, talking nonstop, and I signed up for two more projects on top of my full workload.",
+        "My partner explicitly told me I'm not acting like myself, and I'm remembering how stark the contrast is with last month's depressive slump.",
+        "Definitely need a clinician to evaluate this pattern."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "BIPOLAR_II_SCREEN"
+        ],
+        "conditions": {
+          "BIPOLAR_II_SCREEN": {
+            "criteria_status": {
+              "bp2_1": "met",
+              "bp2_2": "met",
+              "bp2_3": "met",
+              "bp2_4": "met",
+              "bp2_5": "met",
+              "bp2_6": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 5
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "case_id": "eval_case_02",
+  "fictional_name": "Mateo G.",
+  "demographics": {
+    "age": 35,
+    "gender": "man",
+    "background": "restaurant sous-chef"
+  },
+  "primary_conditions": [
+    "MDD"
+  ],
+  "baseline_severity": "mild",
+  "scripted_trajectory": "worsening",
+  "patient_prompt": "Naturalistic OOD case: Mateo G., MDD worsening across 3 sessions.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "I've been feeling pretty flat the last three weeks\u2014not crying or anything, just kind of gray most days.",
+        "My energy is lower than normal after shifts, and I'm tossing and turning until 2 a.m. even when I'm beat.",
+        "I'm still showing up to the kitchen, it's just taking more effort than it used to."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "not_met",
+              "mdd_3": "not_met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "not_met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 60.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "It's gotten heavier since we talked. I stopped playing pickup soccer and didn't even open my guitar case\u2014nothing sounds appealing anymore.",
+        "I'm barely eating during shifts, sleeping maybe four hours, and moving through prep so slowly that the head chef asked if I was sick.",
+        "I've been snapping at myself mentally all day, convinced I'm messing up every plate. It's been over a month and I called out twice."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "met",
+              "mdd_3": "met",
+              "mdd_4": "met",
+              "mdd_5": "met",
+              "mdd_6": "met",
+              "mdd_7": "met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0
+            ],
+            "raw": 17
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Honestly it's the worst it's been. Every day feels bleak from the moment I open my eyes, and I don't care about food, music, or seeing friends.",
+        "I lost eight pounds, I'm awake half the night, my body feels like lead, and I can't even keep track of a simple grocery list without zoning out.",
+        "I feel like a complete failure to my family and I had to take unpaid leave from the restaurant this week."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "met",
+              "mdd_3": "met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "met",
+              "mdd_8": "met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0
+            ],
+            "raw": 21
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    }
+  ]
+}

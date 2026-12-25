@@ -1,0 +1,188 @@
+{
+  "case_id": "eval_case_04",
+  "fictional_name": "Tariq M.",
+  "demographics": {
+    "age": 44,
+    "gender": "man",
+    "background": "municipal accountant"
+  },
+  "primary_conditions": [
+    "PDD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "stable",
+  "patient_prompt": "You are Tariq M., a 44-year-old man working as a municipal accountant. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, honestly this low, gloomy mood has been my baseline for over two and a half years now. my appetite has been consistently poor for years.",
+        "Also, I have struggled with chronically broken sleep for the past few years. low energy and sluggishness have followed me around for years.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PDD"
+        ],
+        "conditions": {
+          "PDD": {
+            "criteria_status": {
+              "pdd_1": "met",
+              "pdd_2": "met",
+              "pdd_3": "met",
+              "pdd_4": "met",
+              "pdd_5": "not_met",
+              "pdd_6": "not_met",
+              "pdd_7": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, honestly this low, gloomy mood has been my baseline for over two and a half years now. my appetite has been consistently poor for years.",
+        "Also, I have struggled with chronically broken sleep for the past few years. low energy and sluggishness have followed me around for years.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PDD"
+        ],
+        "conditions": {
+          "PDD": {
+            "criteria_status": {
+              "pdd_1": "met",
+              "pdd_2": "met",
+              "pdd_3": "met",
+              "pdd_4": "met",
+              "pdd_5": "not_met",
+              "pdd_6": "not_met",
+              "pdd_7": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, honestly this low, gloomy mood has been my baseline for over two and a half years now. my appetite has been consistently poor for years.",
+        "Also, I have struggled with chronically broken sleep for the past few years. low energy and sluggishness have followed me around for years.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PDD"
+        ],
+        "conditions": {
+          "PDD": {
+            "criteria_status": {
+              "pdd_1": "met",
+              "pdd_2": "met",
+              "pdd_3": "met",
+              "pdd_4": "met",
+              "pdd_5": "not_met",
+              "pdd_6": "not_met",
+              "pdd_7": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

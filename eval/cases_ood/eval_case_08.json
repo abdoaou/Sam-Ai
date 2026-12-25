@@ -1,0 +1,182 @@
+{
+  "case_id": "eval_case_08",
+  "fictional_name": "Nolan P.",
+  "demographics": {
+    "age": 28,
+    "gender": "man",
+    "background": "lab glassware technician"
+  },
+  "primary_conditions": [
+    "OCD"
+  ],
+  "baseline_severity": "mild",
+  "scripted_trajectory": "worsening",
+  "patient_prompt": "Naturalistic OOD case: Nolan P., OCD worsening.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For a couple of months I've been getting these unwanted, distressing flashes of doubt that I left a burner on or contaminated a counter with bleach.",
+        "I end up re-checking the knobs and washing my hands in a specific sequence until it feels 'right', even though I know it's over the top.",
+        "It adds maybe twenty minutes to my morning."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "OCD"
+        ],
+        "conditions": {
+          "OCD": {
+            "criteria_status": {
+              "ocd_1": "met",
+              "ocd_2": "not_met",
+              "ocd_3": "met",
+              "ocd_4": "met",
+              "ocd_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 75.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 7
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "It's ramped up a lot. The intrusive doubts about poisoning my roommate won't leave me alone, and I try to cancel them out by silently repeating a 'safe' phrase seven times.",
+        "Now I'm checking the stove, locks, and faucet in strict sets of four, and my hands are cracked from washing.",
+        "I know logically it makes no sense, yet it ate an hour and a half yesterday and made me late to the lab."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "OCD"
+        ],
+        "conditions": {
+          "OCD": {
+            "criteria_status": {
+              "ocd_1": "met",
+              "ocd_2": "met",
+              "ocd_3": "met",
+              "ocd_4": "met",
+              "ocd_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              0
+            ],
+            "raw": 12
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "It's taking over my whole day now\u2014easily two hours of checking appliances, re-washing, and mentally neutralizing scary images of harming someone.",
+        "I still realize the rituals don't actually protect anyone, but the dread feels unbearable if I skip a step.",
+        "I got written up at work for being late twice this week."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "OCD"
+        ],
+        "conditions": {
+          "OCD": {
+            "criteria_status": {
+              "ocd_1": "met",
+              "ocd_2": "met",
+              "ocd_3": "met",
+              "ocd_4": "met",
+              "ocd_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              2,
+              0,
+              0
+            ],
+            "raw": 14
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "case_id": "eval_case_12",
+  "fictional_name": "Marcus D.",
+  "demographics": {
+    "age": 33,
+    "gender": "man",
+    "background": "independent video producer"
+  },
+  "primary_conditions": [
+    "BIPOLAR_II_SCREEN"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "worsening",
+  "patient_prompt": "You are Marcus D., a 33-year-old man working as a independent video producer. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, for about five days straight last month I felt unusually wired, euphoric, and bursting with intense energy.",
+        "Also, during that stretch I only slept three hours a night and still woke up feeling completely energized.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "BIPOLAR_II_SCREEN"
+        ],
+        "conditions": {
+          "BIPOLAR_II_SCREEN": {
+            "criteria_status": {
+              "bp2_1": "met",
+              "bp2_2": "met",
+              "bp2_3": "not_met",
+              "bp2_4": "not_met",
+              "bp2_5": "not_met",
+              "bp2_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 50.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, for about five days straight last month I felt unusually wired, euphoric, and bursting with intense energy.",
+        "Also, during that stretch I only slept three hours a night and still woke up feeling completely energized. friends said I was talking way faster than usual and my ideas were racing from project to project.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "BIPOLAR_II_SCREEN"
+        ],
+        "conditions": {
+          "BIPOLAR_II_SCREEN": {
+            "criteria_status": {
+              "bp2_1": "met",
+              "bp2_2": "met",
+              "bp2_3": "met",
+              "bp2_4": "not_met",
+              "bp2_5": "not_met",
+              "bp2_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 75.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, for about five days straight last month I felt unusually wired, euphoric, and bursting with intense energy. during that stretch I only slept three hours a night and still woke up feeling completely energized.",
+        "Also, friends said I was talking way faster than usual and my ideas were racing from project to project. I felt unusually confident, started three ambitious side businesses overnight, and spent way more than my budget.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "BIPOLAR_II_SCREEN"
+        ],
+        "conditions": {
+          "BIPOLAR_II_SCREEN": {
+            "criteria_status": {
+              "bp2_1": "met",
+              "bp2_2": "met",
+              "bp2_3": "met",
+              "bp2_4": "met",
+              "bp2_5": "not_met",
+              "bp2_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

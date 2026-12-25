@@ -1,0 +1,448 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "framing": "Original-wording clinical screening criteria inspired by ICD-11 and DSM-5-TR frameworks for academic research. Criteria coverage percentages indicate the proportion of listed criteria endorsed in conversation, NOT a clinical probability or formal diagnosis.",
+    "note": "All criterion descriptions are authored in original paraphrased language to avoid reproducing copyrighted diagnostic manual text."
+  },
+  "conditions": {
+    "MDD": {
+      "id": "MDD",
+      "name": "Major Depressive Disorder",
+      "short_name": "MDD",
+      "criteria": [
+        {
+          "id": "mdd_1",
+          "text": "Persistent low, empty, sad, or hopeless mood present most of the day on nearly every day."
+        },
+        {
+          "id": "mdd_2",
+          "text": "Noticeably reduced interest or pleasure in almost all usual hobbies, relationships, or daily activities."
+        },
+        {
+          "id": "mdd_3",
+          "text": "Marked unintentional change in appetite or body weight (either significant decrease or increase)."
+        },
+        {
+          "id": "mdd_4",
+          "text": "Ongoing sleep disruption nearly every night (trouble falling/staying asleep, early waking, or sleeping excessively)."
+        },
+        {
+          "id": "mdd_5",
+          "text": "Observable physical restlessness or noticeably slowed movement/speech noticed by others."
+        },
+        {
+          "id": "mdd_6",
+          "text": "Daily physical exhaustion, heavy fatigue, or loss of baseline energy."
+        },
+        {
+          "id": "mdd_7",
+          "text": "Pervasive feelings of worthlessness or disproportionate, inappropriate self-blame and guilt."
+        },
+        {
+          "id": "mdd_8",
+          "text": "Reduced ability to concentrate, think clearly, retain information, or make everyday decisions."
+        },
+        {
+          "id": "mdd_9",
+          "text": "Recurrent thoughts of death, wishing not to wake up, or suicidal thoughts/plans."
+        }
+      ],
+      "required_count": 5,
+      "must_include_any_of": ["mdd_1", "mdd_2"],
+      "duration": {
+        "min_days": 14,
+        "description": "Symptoms present most days for at least 2 consecutive weeks."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Direct physiological effect of a substance, medication, or medical illness (e.g., hypothyroidism)",
+        "History of a clear manic or hypomanic episode (screen Bipolar spectrum instead)",
+        "Better explained by an acute primary psychotic presentation"
+      ],
+      "linked_scales": ["PHQ-9"]
+    },
+    "PDD": {
+      "id": "PDD",
+      "name": "Persistent Depressive Disorder (Dysthymia)",
+      "short_name": "PDD",
+      "criteria": [
+        {
+          "id": "pdd_1",
+          "text": "Chronically depressed or down mood present more days than not over an extended multi-year period."
+        },
+        {
+          "id": "pdd_2",
+          "text": "Persistently poor appetite or habitual overeating."
+        },
+        {
+          "id": "pdd_3",
+          "text": "Long-standing insomnia or excessive daytime sleeping."
+        },
+        {
+          "id": "pdd_4",
+          "text": "Chronic low energy, sluggishness, or ongoing fatigue."
+        },
+        {
+          "id": "pdd_5",
+          "text": "Persistently low self-esteem or chronic self-criticism."
+        },
+        {
+          "id": "pdd_6",
+          "text": "Ongoing difficulty concentrating or indecisiveness."
+        },
+        {
+          "id": "pdd_7",
+          "text": "Enduring sense of pessimism or hopelessness about the future."
+        }
+      ],
+      "required_count": 3,
+      "must_include_any_of": ["pdd_1"],
+      "duration": {
+        "min_days": 730,
+        "description": "Chronic depressed mood lasting at least 2 years (1 year in youth), without symptom-free breaks exceeding 2 months."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "History of manic or hypomanic episodes",
+        "Direct physiological effect of substances or a general medical condition",
+        "Better explained by a persistent psychotic condition"
+      ],
+      "linked_scales": ["PHQ-9"]
+    },
+    "GAD": {
+      "id": "GAD",
+      "name": "Generalized Anxiety Disorder",
+      "short_name": "GAD",
+      "criteria": [
+        {
+          "id": "gad_1",
+          "text": "Excessive, pervasive worry and apprehensive expectation across multiple life areas (work, health, finances, family)."
+        },
+        {
+          "id": "gad_2",
+          "text": "Persistent difficulty controlling or shutting off the worry spiral."
+        },
+        {
+          "id": "gad_3",
+          "text": "Feeling keyed up, restless, or constantly on edge."
+        },
+        {
+          "id": "gad_4",
+          "text": "Becoming easily fatigued or drained by persistent mental tension."
+        },
+        {
+          "id": "gad_5",
+          "text": "Difficulty focusing or experiencing one's mind going blank due to worry."
+        },
+        {
+          "id": "gad_6",
+          "text": "Heightened irritability or short temper."
+        },
+        {
+          "id": "gad_7",
+          "text": "Persistent physical muscle tension (jaw clenching, neck/shoulder stiffness, aches)."
+        },
+        {
+          "id": "gad_8",
+          "text": "Unsatisfying, restless sleep or trouble falling/staying asleep due to racing thoughts."
+        }
+      ],
+      "required_count": 5,
+      "must_include_any_of": ["gad_1", "gad_2"],
+      "duration": {
+        "min_days": 180,
+        "description": "Excessive worry occurring more days than not for at least 6 months."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Direct physiological effect of stimulants, caffeine excess, medications, or hyperthyroidism",
+        "Worry restricted solely to another specific condition (e.g., panic attacks only, social scrutiny only, or trauma reminders only)"
+      ],
+      "linked_scales": ["GAD-7"]
+    },
+    "PANIC": {
+      "id": "PANIC",
+      "name": "Panic Disorder",
+      "short_name": "Panic",
+      "criteria": [
+        {
+          "id": "pan_1",
+          "text": "Recurrent, abrupt surges of intense fear or discomfort that peak within minutes and sometimes occur unexpectedly."
+        },
+        {
+          "id": "pan_2",
+          "text": "Cardiorespiratory arousal during episodes (pounding/racing heart, chest tightness, or shortness of breath)."
+        },
+        {
+          "id": "pan_3",
+          "text": "Autonomic physical symptoms during episodes (sweating, trembling, hot/cold flashes, dizziness, or nausea)."
+        },
+        {
+          "id": "pan_4",
+          "text": "Cognitive alarm during episodes (fear of losing control, going crazy, fainting, or dying; or feelings of unreality/detachment)."
+        },
+        {
+          "id": "pan_5",
+          "text": "Ongoing anticipatory worry about having additional attacks or their consequences (e.g., heart attack, embarrassment)."
+        },
+        {
+          "id": "pan_6",
+          "text": "Maladaptive behavioral avoidance or safety behaviors designed to prevent future attacks (avoiding transit, crowds, exercise)."
+        }
+      ],
+      "required_count": 4,
+      "must_include_any_of": ["pan_1"],
+      "duration": {
+        "min_days": 30,
+        "description": "At least 1 month of persistent concern about additional attacks or significant behavioral change following an attack."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Direct physiological effects of substances (stimulants, withdrawal) or medical conditions (cardiac arrhythmia, thyroid/vestibular disorders)",
+        "Attacks occur exclusively in response to a single specific phobia, social setting, or trauma trigger"
+      ],
+      "linked_scales": ["GAD-7"]
+    },
+    "SOCIAL_ANXIETY": {
+      "id": "SOCIAL_ANXIETY",
+      "name": "Social Anxiety Disorder",
+      "short_name": "Social Anxiety",
+      "criteria": [
+        {
+          "id": "soc_1",
+          "text": "Marked fear or anxiety about social interactions, being observed, or performing in front of others."
+        },
+        {
+          "id": "soc_2",
+          "text": "Core fear of negative evaluation, humiliation, rejection, offending others, or showing visible anxiety symptoms."
+        },
+        {
+          "id": "soc_3",
+          "text": "Social situations almost always trigger immediate fear or physical anxiety (blushing, shaking, racing heart)."
+        },
+        {
+          "id": "soc_4",
+          "text": "Feared social settings are actively avoided or endured only with intense distress."
+        },
+        {
+          "id": "soc_5",
+          "text": "The level of fear is out of proportion to the actual social threat in the person's cultural context."
+        }
+      ],
+      "required_count": 4,
+      "must_include_any_of": ["soc_1", "soc_2"],
+      "duration": {
+        "min_days": 180,
+        "description": "Persistent social fear and avoidance typically lasting 6 months or longer."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Direct physiological effects of substances or medical conditions",
+        "Fear is strictly limited to panic-attack fear, body image preoccupation, or a visible medical condition that fully accounts for distress"
+      ],
+      "linked_scales": ["GAD-7"]
+    },
+    "PTSD": {
+      "id": "PTSD",
+      "name": "Post-Traumatic Stress Disorder",
+      "short_name": "PTSD",
+      "criteria": [
+        {
+          "id": "ptsd_1",
+          "text": "Exposure to a severely threatening or traumatic event (directly experienced, witnessed, learned of involving close others, or repeated work exposure)."
+        },
+        {
+          "id": "ptsd_2",
+          "text": "Intrusive re-experiencing of the event (unwanted memories, trauma-related nightmares, flashbacks, or strong distress at reminders)."
+        },
+        {
+          "id": "ptsd_3",
+          "text": "Persistent effortful avoidance of internal trauma memories/thoughts or external reminders (places, people, conversations)."
+        },
+        {
+          "id": "ptsd_4",
+          "text": "Persistent negative shifts in beliefs or mood after the event (self-blame, detachment, numbness, distrust, inability to feel positive emotions)."
+        },
+        {
+          "id": "ptsd_5",
+          "text": "Hyperarousal and heightened reactivity (hypervigilance, exaggerated startle response, irritable outbursts, reckless behavior, or severe sleep/focus disruption)."
+        }
+      ],
+      "required_count": 5,
+      "must_include_any_of": ["ptsd_1"],
+      "duration": {
+        "min_days": 30,
+        "description": "Symptom clusters persisting for more than 1 month after the traumatic event."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Direct physiological effect of substances, medications, or traumatic brain injury alone"
+      ],
+      "linked_scales": ["PCL-5"]
+    },
+    "OCD": {
+      "id": "OCD",
+      "name": "Obsessive-Compulsive Disorder",
+      "short_name": "OCD",
+      "criteria": [
+        {
+          "id": "ocd_1",
+          "text": "Recurrent, intrusive, unwanted thoughts, urges, or mental images that trigger marked anxiety or distress (obsessions)."
+        },
+        {
+          "id": "ocd_2",
+          "text": "Active attempts to suppress, ignore, or neutralize intrusive thoughts with another thought or action."
+        },
+        {
+          "id": "ocd_3",
+          "text": "Repetitive observable behaviors (washing, checking, ordering) or covert mental rituals (counting, silently repeating phrases) performed under rigid rules."
+        },
+        {
+          "id": "ocd_4",
+          "text": "Rituals are aimed at reducing distress or preventing a dreaded event, yet are excessive or not realistically connected to what they aim to prevent."
+        },
+        {
+          "id": "ocd_5",
+          "text": "Obsessions or compulsions consume substantial time (commonly >1 hour/day) or disrupt daily functioning."
+        }
+      ],
+      "required_count": 4,
+      "must_include_any_of": ["ocd_1", "ocd_3"],
+      "duration": {
+        "min_days": 14,
+        "description": "Persistent obsessions/compulsions causing significant time loss (>1 hour/day) or distress."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Direct physiological effects of substances or medical conditions",
+        "Preoccupations better explained by generalized real-life worry, eating concerns, trauma intrusions, or depressive rumination"
+      ],
+      "linked_scales": ["GAD-7"]
+    },
+    "ADHD": {
+      "id": "ADHD",
+      "name": "Attention-Deficit/Hyperactivity Disorder",
+      "short_name": "ADHD",
+      "criteria": [
+        {
+          "id": "adhd_1",
+          "text": "Frequent lapses in sustained attention, careless mistakes, or difficulty staying focused on routine or lengthy tasks."
+        },
+        {
+          "id": "adhd_2",
+          "text": "Persistent disorganization, poor time management, missed deadlines, or chronic difficulty starting/finishing multi-step tasks."
+        },
+        {
+          "id": "adhd_3",
+          "text": "Easily distracted by extraneous stimuli or unrelated thoughts, and frequent forgetfulness or misplacing daily items."
+        },
+        {
+          "id": "adhd_4",
+          "text": "Internal restlessness, fidgeting, difficulty staying seated, or feeling perpetually driven by a motor."
+        },
+        {
+          "id": "adhd_5",
+          "text": "Impulsivity such as blurting out answers, interrupting conversations, difficulty waiting turns, or hasty decisions."
+        },
+        {
+          "id": "adhd_6",
+          "text": "Evidence that several attention or hyperactivity-impulsivity traits began in childhood (prior to age 12) and appear across two or more settings (e.g., work/school and home)."
+        }
+      ],
+      "required_count": 4,
+      "must_include_any_of": ["adhd_1", "adhd_2", "adhd_4"],
+      "duration": {
+        "min_days": 180,
+        "description": "Persistent pattern for at least 6 months with developmental onset in childhood and cross-setting impact."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Symptoms occur exclusively during a mood episode, anxiety flare, severe sleep deprivation, or substance use",
+        "Better explained by a primary psychotic or neurocognitive condition"
+      ],
+      "linked_scales": ["ASRS"]
+    },
+    "INSOMNIA": {
+      "id": "INSOMNIA",
+      "name": "Insomnia Disorder",
+      "short_name": "Insomnia",
+      "criteria": [
+        {
+          "id": "ins_1",
+          "text": "Recurring difficulty initiating sleep at bedtime."
+        },
+        {
+          "id": "ins_2",
+          "text": "Difficulty maintaining sleep with frequent nighttime awakenings and trouble returning to sleep."
+        },
+        {
+          "id": "ins_3",
+          "text": "Waking significantly earlier than desired without being able to fall back asleep."
+        },
+        {
+          "id": "ins_4",
+          "text": "Sleep disturbance occurs despite adequate time, quiet environment, and opportunity for sleep."
+        },
+        {
+          "id": "ins_5",
+          "text": "Daytime consequences such as fatigue, impaired concentration, mood irritability, or reduced work/academic performance."
+        }
+      ],
+      "required_count": 3,
+      "must_include_any_of": ["ins_1", "ins_2", "ins_3"],
+      "duration": {
+        "min_days": 90,
+        "description": "Sleep difficulties occurring at least 3 nights per week for at least 3 months."
+      },
+      "impairment_required": true,
+      "exclusions": [
+        "Better explained by another sleep-wake disorder (e.g., obstructive sleep apnea, circadian rhythm shift, restless legs)",
+        "Direct physiological effect of substances (caffeine, alcohol, stimulants) or medications"
+      ],
+      "linked_scales": ["ISI"]
+    },
+    "BIPOLAR_II_SCREEN": {
+      "id": "BIPOLAR_II_SCREEN",
+      "name": "Bipolar II Disorder (Hypomania Screen)",
+      "short_name": "Bipolar II Screen",
+      "criteria": [
+        {
+          "id": "bp2_1",
+          "text": "Distinct period of persistently elevated, expansive, or unusually irritable mood paired with noticeably increased energy or goal-directed activity."
+        },
+        {
+          "id": "bp2_2",
+          "text": "Markedly decreased need for sleep while still feeling rested and energized (e.g., sleeping 3-4 hours without fatigue)."
+        },
+        {
+          "id": "bp2_3",
+          "text": "Noticeably increased talkativeness, pressured speech, or racing thoughts/rapidly jumping ideas."
+        },
+        {
+          "id": "bp2_4",
+          "text": "Inflated confidence, heightened distractibility, or surge in goal-directed projects/risky impulsive choices (spending, ventures)."
+        },
+        {
+          "id": "bp2_5",
+          "text": "Change in mood and energy is uncharacteristic of the person's baseline and observable to others, without hospitalization or psychosis."
+        },
+        {
+          "id": "bp2_6",
+          "text": "Lifetime history of at least one major depressive episode (persistent low mood/anhedonia with neurovegetative symptoms)."
+        }
+      ],
+      "required_count": 4,
+      "must_include_any_of": ["bp2_1"],
+      "duration": {
+        "min_days": 4,
+        "description": "Hypomanic period lasting at least 4 consecutive days (plus a history of at least one 2-week depressive episode)."
+      },
+      "impairment_required": false,
+      "exclusions": [
+        "History of a full manic episode (hospitalization, psychosis, or severe functional breakdown -> screen Bipolar I)",
+        "Direct physiological effect of antidepressants, stimulants, steroids, or substances"
+      ],
+      "linked_scales": ["PHQ-9"]
+    }
+  }
+}

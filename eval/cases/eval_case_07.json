@@ -1,0 +1,182 @@
+{
+  "case_id": "eval_case_07",
+  "fictional_name": "Sora T.",
+  "demographics": {
+    "age": 22,
+    "gender": "non-binary person",
+    "background": "undergraduate music major"
+  },
+  "primary_conditions": [
+    "SOCIAL_ANXIETY"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "You are Sora T., a 22-year-old non-binary person working as a undergraduate music major. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, being watched or speaking up in group conversations fills me with intense dread. I am terrified people will judge me, think I sound foolish, or notice me blushing.",
+        "Also, almost every time I have to interact with unfamiliar people my heart races and my hands shake. I turn down invitations and stay mute on team calls just to avoid that awful discomfort.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "SOCIAL_ANXIETY"
+        ],
+        "conditions": {
+          "SOCIAL_ANXIETY": {
+            "criteria_status": {
+              "soc_1": "met",
+              "soc_2": "met",
+              "soc_3": "met",
+              "soc_4": "met",
+              "soc_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, being watched or speaking up in group conversations fills me with intense dread.",
+        "Also, I am terrified people will judge me, think I sound foolish, or notice me blushing. almost every time I have to interact with unfamiliar people my heart races and my hands shake.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "SOCIAL_ANXIETY"
+        ],
+        "conditions": {
+          "SOCIAL_ANXIETY": {
+            "criteria_status": {
+              "soc_1": "met",
+              "soc_2": "met",
+              "soc_3": "met",
+              "soc_4": "not_met",
+              "soc_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 75.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, being watched or speaking up in group conversations fills me with intense dread.",
+        "Also, I am terrified people will judge me, think I sound foolish, or notice me blushing.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "SOCIAL_ANXIETY"
+        ],
+        "conditions": {
+          "SOCIAL_ANXIETY": {
+            "criteria_status": {
+              "soc_1": "met",
+              "soc_2": "met",
+              "soc_3": "not_met",
+              "soc_4": "not_met",
+              "soc_5": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 50.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    }
+  ]
+}

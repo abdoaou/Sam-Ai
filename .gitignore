@@ -1,0 +1,27 @@
+# Python / Tests
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.venv/
+.venv-local/
+venv/
+desktop.ini
+Thumbs.db
+
+# Local encrypted user data & keys (NEVER commit user transcripts or keys)
+data/*.db
+data/.sam_fernet.key
+
+# Large raw/processed datasets, checkpoints, exports & logs
+data/raw/*.jsonl
+data/processed/*.jsonl
+data/processed/*.json
+checkpoints/
+exports/
+runs/
+*.gguf
+*.safetensors
+*.bin

@@ -1,0 +1,194 @@
+{
+  "case_id": "eval_case_03",
+  "fictional_name": "Nadia S.",
+  "demographics": {
+    "age": 31,
+    "gender": "woman",
+    "background": "pediatric physical therapist"
+  },
+  "primary_conditions": [
+    "MDD"
+  ],
+  "baseline_severity": "severe",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "You are Nadia S., a 31-year-old woman working as a pediatric physical therapist. Reveal your experiences naturally in everyday language without naming clinical diagnoses.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "For session 1, most days I just feel this heavy, empty sadness I cannot shake off. I have completely lost interest in music, gaming, and seeing my friends.",
+        "Also, my appetite vanished and I have dropped about ten pounds without trying. my sleep is a mess nearly every night and I wake up at 4am staring at the ceiling. my coworker even asked why I was moving and talking so slowly this week.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "met",
+              "mdd_3": "met",
+              "mdd_4": "met",
+              "mdd_5": "met",
+              "mdd_6": "not_met",
+              "mdd_7": "not_met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 15
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "For session 2, most days I just feel this heavy, empty sadness I cannot shake off. I have completely lost interest in music, gaming, and seeing my friends.",
+        "Also, my appetite vanished and I have dropped about ten pounds without trying. my sleep is a mess nearly every night and I wake up at 4am staring at the ceiling.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "met",
+              "mdd_3": "met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "not_met",
+              "mdd_7": "not_met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 8
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "For session 3, most days I just feel this heavy, empty sadness I cannot shake off.",
+        "Also, I have completely lost interest in music, gaming, and seeing my friends. my appetite vanished and I have dropped about ten pounds without trying.",
+        "This has been going on consistently for weeks and months, and it has made work and daily life much harder."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "met",
+              "mdd_3": "met",
+              "mdd_4": "not_met",
+              "mdd_5": "not_met",
+              "mdd_6": "not_met",
+              "mdd_7": "not_met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 60.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 6
+          },
+          "GAD-7": {
+            "items": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 0
+          }
+        }
+      }
+    }
+  ]
+}

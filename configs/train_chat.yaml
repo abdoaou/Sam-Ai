@@ -1,0 +1,65 @@
+# Configuration for sam-chat LoRA fine-tuning
+# Default base model uses Apache-2.0 Qwen2.5 (no gated HF access required).
+# Override via CLI flags or edit base_model below (e.g., Qwen/Qwen2.5-3B-Instruct for <=8GB VRAM).
+
+experiment_name: "sam-chat"
+seed: 42
+
+# Adapter architecture: "separate" (dedicated sam-chat + sam-assessor) or "multitask" (single shared adapter)
+adapter_mode: "separate"
+
+# Model settings
+base_model: "Qwen/Qwen2.5-7B-Instruct"
+fallback_small_model: "Qwen/Qwen2.5-3B-Instruct"
+trust_remote_code: false
+
+# Quantization (4-bit QLoRA)
+use_4bit: true
+bnb_4bit_quant_type: "nf4"
+bnb_4bit_compute_dtype: "bfloat16"   # auto-falls back to float16 if GPU lacks bf16
+bnb_4bit_use_double_quant: true
+use_unsloth: false                   # set true on Linux/WSL2 if unsloth is installed
+
+# LoRA hyperparameters
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.05
+lora_target_modules:
+  - "q_proj"
+  - "k_proj"
+  - "v_proj"
+  - "o_proj"
+  - "gate_proj"
+  - "up_proj"
+  - "down_proj"
+
+# Dataset paths
+train_file: "data/processed/chat_train.jsonl"
+val_file: "data/processed/chat_val.jsonl"
+multitask_assessor_train_file: "data/processed/assessor_train.jsonl"
+multitask_assessor_val_file: "data/processed/assessor_val.jsonl"
+
+# Training hyperparameters
+output_dir: "checkpoints/sam-chat"
+max_seq_length: 2048
+num_train_epochs: 3
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+learning_rate: 1.5e-4
+weight_decay: 0.01
+warmup_ratio: 0.05
+lr_scheduler_type: "cosine"
+max_grad_norm: 0.3
+packing: false                       # Always off for multi-turn dialogues
+gradient_checkpointing: true
+assistant_only_loss: true
+
+# Logging, evaluation & checkpointing
+logging_steps: 10
+eval_steps: 100
+save_steps: 100
+save_total_limit: 3
+early_stopping_patience: 3
+report_to: "tensorboard"             # change to "wandb" if desired
+logging_dir: "runs/sam-chat"

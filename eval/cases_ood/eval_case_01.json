@@ -1,0 +1,194 @@
+{
+  "case_id": "eval_case_01",
+  "fictional_name": "Amira T.",
+  "demographics": {
+    "age": 29,
+    "gender": "woman",
+    "background": "civil litigation paralegal"
+  },
+  "primary_conditions": [
+    "MDD"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "Naturalistic OOD case: Amira T., MDD improving across 3 sessions.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Honestly, since late September I've been walking around feeling hollow and tearful almost every afternoon. Even cooking with my sister\u2014which I normally love\u2014feels like a chore I just want to skip.",
+        "I've been forgetting to eat lunch and my jeans are loose, plus I'm up staring at the blinds at 3 a.m. and dragging myself through the office like my shoes are filled with concrete.",
+        "I keep thinking my team would be better off with someone sharper; I had to re-read a two-page brief four times yesterday because my brain just wouldn't stick to it. It's been over a month and I'm falling behind on filings."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "met",
+              "mdd_3": "met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "met",
+              "mdd_8": "met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              0
+            ],
+            "raw": 18
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "A small shift this week\u2014I actually enjoyed a walk with my sister on Sunday, and my appetite is mostly back. Still, that gray, downcast mood hangs over most of my weekdays.",
+        "I'm still waking up too early and feeling wiped out by 2 p.m., and focusing on long documents still takes twice as long as usual.",
+        "It's been about six weeks total now and I'm still needing extensions at work, though not as badly as before."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "met",
+              "mdd_2": "not_met",
+              "mdd_3": "not_met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "not_met",
+              "mdd_8": "met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 11
+          },
+          "GAD-7": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Things are noticeably lighter. My mood has been decent most days, I'm cooking again, and my focus at the firm is mostly back on track.",
+        "The only leftover piece is that I still wake up early a couple of nights a week and feel a bit sluggish in the mornings.",
+        "Work is manageable again now."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "MDD"
+        ],
+        "conditions": {
+          "MDD": {
+            "criteria_status": {
+              "mdd_1": "not_met",
+              "mdd_2": "not_met",
+              "mdd_3": "not_met",
+              "mdd_4": "met",
+              "mdd_5": "not_met",
+              "mdd_6": "met",
+              "mdd_7": "not_met",
+              "mdd_8": "not_met",
+              "mdd_9": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 40.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 5
+          },
+          "GAD-7": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "case_id": "eval_case_05",
+  "fictional_name": "Leila B.",
+  "demographics": {
+    "age": 26,
+    "gender": "woman",
+    "background": "pharmacy technician"
+  },
+  "primary_conditions": [
+    "PANIC"
+  ],
+  "baseline_severity": "moderate",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "Naturalistic OOD case: Leila B., panic attacks improving.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Twice last month, out of complete nowhere\u2014once while folding laundry, once on the train\u2014this huge surge of terror hit me and peaked in a few minutes.",
+        "My pulse went crazy, I felt like I couldn't pull enough air in, my palms were soaked and shaking, and I genuinely thought I was having a heart attack and about to pass out.",
+        "Ever since, I've been dreading the next ambush and I've stopped taking the subway altogether, paying for rideshares to work because I'm terrified it'll happen underground."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PANIC"
+        ],
+        "conditions": {
+          "PANIC": {
+            "criteria_status": {
+              "pan_1": "met",
+              "pan_2": "met",
+              "pan_3": "met",
+              "pan_4": "met",
+              "pan_5": "met",
+              "pan_6": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              0
+            ],
+            "raw": 12
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Only one brief surge this week\u2014my heart raced and I got dizzy for a few minutes, though I reminded myself it wasn't a heart attack.",
+        "I'm still bracing for another one and still avoiding crowded trains.",
+        "It's been about two months now and commuting is still a headache."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PANIC"
+        ],
+        "conditions": {
+          "PANIC": {
+            "criteria_status": {
+              "pan_1": "met",
+              "pan_2": "met",
+              "pan_3": "not_met",
+              "pan_4": "not_met",
+              "pan_5": "met",
+              "pan_6": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              2,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 2
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 7
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Zero surges all week! I actually rode the train three stops yesterday without bolting.",
+        "I still get a brief flicker of 'what if it comes back' before I tap my transit card, but it passes fast.",
+        "Getting to work is back to normal."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PANIC"
+        ],
+        "conditions": {
+          "PANIC": {
+            "criteria_status": {
+              "pan_1": "not_met",
+              "pan_2": "not_met",
+              "pan_3": "not_met",
+              "pan_4": "not_met",
+              "pan_5": "met",
+              "pan_6": "not_met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 25.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 1
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          }
+        }
+      }
+    }
+  ]
+}

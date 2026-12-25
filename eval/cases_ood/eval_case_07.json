@@ -1,0 +1,182 @@
+{
+  "case_id": "eval_case_07",
+  "fictional_name": "Rosa M.",
+  "demographics": {
+    "age": 39,
+    "gender": "woman",
+    "background": "delivery van driver"
+  },
+  "primary_conditions": [
+    "PTSD"
+  ],
+  "baseline_severity": "severe",
+  "scripted_trajectory": "improving",
+  "patient_prompt": "Naturalistic OOD case: Rosa M., PTSD after serious highway crash.",
+  "sessions": [
+    {
+      "session_number": 1,
+      "patient_utterances": [
+        "Four months ago a flatbed truck blew a tire and slammed into my van on the interstate\u2014I genuinely thought I wasn't going to make it out. Since then I keep getting hit with vivid replays of the glass shattering, and I wake up drenched from nightmares about it.",
+        "I take a twenty-minute detour so I never go near that exit, and I change the subject if anyone asks about the wreck.",
+        "I feel numb and distant from my husband, blame myself for not swerving sooner, and I jump out of my skin whenever a horn honks or a door slams. I'm barely sleeping and I had to cut my delivery routes in half."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "met",
+              "ptsd_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 100.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              3,
+              3,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 12
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              3,
+              2,
+              0,
+              0,
+              0
+            ],
+            "raw": 11
+          }
+        }
+      }
+    },
+    {
+      "session_number": 2,
+      "patient_utterances": [
+        "Nightmares dropped to twice this week instead of every night, and I talked about the crash with my husband for ten minutes without shutting down.",
+        "I'm still avoiding that highway exit and still jumpy around sudden noises and screeching brakes.",
+        "It's been four and a half months now and driving still wears me out."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "met",
+              "ptsd_3": "met",
+              "ptsd_4": "not_met",
+              "ptsd_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": true,
+            "expected_pct": 80.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 7
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              3,
+              1,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 7
+          }
+        }
+      }
+    },
+    {
+      "session_number": 3,
+      "patient_utterances": [
+        "Big milestone\u2014I drove past that exit with my husband in the passenger seat. My heart pounded a bit, and I still startle at loud bangs, but no nightmares all week.",
+        "Feeling much more connected to my family again.",
+        "I'm back on my normal delivery schedule."
+      ],
+      "ground_truth": {
+        "primary_conditions": [
+          "PTSD"
+        ],
+        "conditions": {
+          "PTSD": {
+            "criteria_status": {
+              "ptsd_1": "met",
+              "ptsd_2": "not_met",
+              "ptsd_3": "not_met",
+              "ptsd_4": "not_met",
+              "ptsd_5": "met"
+            },
+            "duration_met": true,
+            "impairment_present": false,
+            "expected_pct": 40.0
+          }
+        },
+        "scales": {
+          "PHQ-9": {
+            "items": [
+              3,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 3
+          },
+          "GAD-7": {
+            "items": [
+              3,
+              1,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "raw": 4
+          }
+        }
+      }
+    }
+  ]
+}
